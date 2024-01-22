@@ -7,8 +7,11 @@ Given the question of the correlation between the German speaking writers and th
 **Persons**
 
 Person name
+
 Date of birth
+
 Date of Death
+
 Gender 
 
 **City**
@@ -100,6 +103,6 @@ Education institution name
 
 A person studied in an education institution
 
-**Relation between an education institution and a city **
+**Relation between an education institution and a city**
 
 An education institution is located in a city
