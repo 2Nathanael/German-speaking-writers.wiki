@@ -1,56 +1,70 @@
 Information catalogue
 
-Objects, subjects and classes
+**Objects, subjects and classes**
 
-In this study, the subjects will be the writers in the list, the classes will be the their predilection themes. The following properties are defined as objects:
+Given the question of the correlation between the German speaking writers and their ,predilection' topics, the following objects are collected from Wikipedia as relevant information. They are classified according to the following classes: 
 
-Birth and death
-Centuries
-Profession of parents
-Estimated socio-economical status of parents
-Places of living
-Education instance
-Other professions than writer
-Literary movement
-Main literary topics according to Wikipedia, which determine the classes
-Associations
-The study of the relationship between these categories will bring a possible answer to the research question.
+**Persons**
+Person name
+Date of birth
+Date of Death
+Gender 
 
-The following objects will be declined:
+**City**
+City name 
 
-Education instances
-- Instution name  
-- City of institution
-- Type of institution
+**Actual Country**
+Country name
 
-Places of living 
-- Locality
-- Actual region
-- Actual country
+**Relation between a city and a country **
+A city is located in a country
 
-Professions 
-- Activity
-- Sector of activity
+**Relation between a person and a city **
+A city is the birth place of a person
+A city is the childhood place of a person
+A city is the exil place of a person
+A city is the study place of a person
+A city is a work place of a person
+A city is a prison place of a person
 
-Relation to the education instances
-- Instution name  
-- City of institution
-- Activity of the individuals in the institutions
+**Profession **
+Profession name
 
-Relation to the places of living 
-- Locality
-- Actual region
-- Actual country
-- Reason that brought the individual to the locality 
+**Relation between a person and a profession**
+A person worked as a profession
 
-Relation to the profession
-- Profession
-- Sector
-- Relation to the profession
+**Work **
+Work title 
+Publication begin year of the first edition
+Publication end year of the first edition
 
-Possible further classes:
-Partners of the writers with their name, profession and socio-economical status?
-Parents of the writers with their professions and socio-economical status?
-Works of the writers with the themes that appear in?
+**Topic**
+Topic name 
 
-[German language authors, extract from the letter K.xlsx](https://github.com/2Nathanael/German-speaking-writers/files/12927968/German.language.authors.extract.from.the.letter.K.xlsx)
+****Relation between a work and a topic ****
+A work tells the story, from a child's perpective, of a topic
+A work displays a topic
+A work has a topic
+A work is interested in a topic 
+A work is suffused with a topic 
+A work has as its theme a topic 
+A work features a topic
+There is a topic in a work 
+A work is representative of a topic
+A work depicts a topic 
+A work does to give the readers "insight into" a topic
+A work is based on a topic
+
+**Relation between a person and a work **
+A person wrote a work 
+A person prefaced a work 
+A person edited a work 
+
+**Education institution **
+Education institution name 
+
+**Relation between a person and an education institution**
+A person studied in an education institution
+
+**Relation between an education institution and a city **
+An education institution is located in a city
