@@ -3,8 +3,8 @@ In the conceptual model, thirteen classes are represented. Six from these classe
 1. **The class person**
 A _person_ is a page recorded in the following list: https://en.wikipedia.org/wiki/List_of_German-language_authors
 A _name_ of a person is the title of a Wikipedia page recorded under the following link: https://en.wikipedia.org/wiki/List_of_German-language_authors.
-The _birth year_ of the person is the number with four caracters which lies in the left part within the parentheses coming right after the repetition of the title in the Wkipedia's text. 
-The _death year_ of the person is the number with four caracters which lies in the right part within the parentheses coming right after the repetition of the title in the Wkipedia's text.  
+The birth_date of the person is the date indicated as such on Wikipedia. The _birth year_ of the person is the number with four caracters which lies in the left part within the parentheses coming right after the repetition of the title in the Wkipedia's text. 
+THe death date of the person is the date indicated as such on Wikipedia. The _death year_ of the person is the number with four caracters which lies in the right part within the parentheses coming right after the repetition of the title in the Wkipedia's text.  
 
 2. **The class city**
 A _city_ is a Wikipedia page mentionned on the pages concerning the persons which lead to a geographical place which is not an actual sovereign state figuring on the follwing page: https://en.wikipedia.org/wiki/List_of_sovereign_states. 
