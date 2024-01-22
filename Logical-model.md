@@ -1,6 +1,6 @@
 Conceptual model according to the php guide from a conceptual model to a database
 
-person(pk_person, birth_year, death_year, gender, notes)
+person(pk_person, birth_date, birth_year, death_date death_year, gender, notes)
 
 City(pk_city, region_according_to_actual_names, actual_country, notes)
 ¨
