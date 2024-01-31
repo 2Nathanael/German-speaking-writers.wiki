@@ -8,9 +8,9 @@ Given the question of the correlation between the German speaking writers and th
 
 Person name
 
-Date of birth
+Birth date
 
-Date of Death
+Death date
 
 Gender 
 
@@ -20,7 +20,7 @@ City name
 
 **Actual Country**
 
-Country name
+Country name in year 2024
 
 **Relation between a city and a country**
 
