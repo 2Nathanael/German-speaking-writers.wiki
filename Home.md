@@ -7,16 +7,29 @@ As example project for the use of Digital Methodology, the answer to these quest
 **Table of contents**
 
 **1. Presentation of the Research project and pertinence of using digital methodology** 
+
 Presentation of the objects 
+
 Information catalogue
-Relationships between the objects 
+
+Relationships between the objects$
+ 
 Concetualizing of the Objects
+
 The conceptual model
+
 Explanations for the conceptual model Logical model
+
 The SQLite Database with 10 writers as example
+
 **2 examples for SQLqueries**
+
 Example of visualisation of a query in a spreadsheet program
+
 **SPRAQL queries**
+
 Examples of SPARQL queries
+
 Example of resutlts for SPARQl queries
+
 **Visualization of a SPARQL query aggregated by SQL**
